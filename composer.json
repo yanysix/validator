@@ -1,0 +1,26 @@
+{
+    "name": "yanysix/validator",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "yanysix",
+            "email": "taratynova.yana@bk.ru"
+        }
+    ],
+    "minimum-stability": "dev",
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "FileUploader\\": "src/"
+        }
+    },
+    "repositories": [
+        {
+            "type": "path",
+            "url": "../file-uploader"
+        }
+    ]
+}
